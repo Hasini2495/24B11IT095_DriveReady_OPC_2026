@@ -1,0 +1,15 @@
+question,expected_price
+How much does one notebook cost?,50
+What is the price of one blue pen?,10
+How much does one black pen cost?,10
+What is the price of one pencil?,5
+How much does one eraser cost?,5
+What is the price of one geometry box?,80
+How much does one marker cost?,25
+What is the price of one file?,20
+How much do 5 notebooks cost?,250
+What is the cost of 3 blue pens?,30
+How much do 4 geometry boxes cost?,320
+What is the total for 2 notebooks and 3 blue pens?,130
+What is the total for 2 notebooks and 2 geometry boxes?,260
+I have Rs. 100. Can I buy 1 notebook and 2 blue pens?,70
